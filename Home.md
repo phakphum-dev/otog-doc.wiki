@@ -6,15 +6,4 @@
   คู่มือการใช้ OTOG สำหรับ ADMIN<br><i>OTOG User Guide for ADMIN</i>
 </p>
 
-# สารบัญ
-
-## โจทย์ขั้นปกติ
-
-- [✏ การสร้างโจทย์ทั่วไป](https://raw.githubusercontent.com/phakphum-dev/otog-doc/main/Problem/BasicProblem.md)
-
-## โจทย์ขั้นสูง
-
-- [💯Custom Script (สคริปตรวจ)](https://raw.githubusercontent.com/phakphum-dev/otog-doc/main/Problem/CustomScript.md)
-- [🔗Subtask (การมัดเทสเคส)](https://raw.githubusercontent.com/phakphum-dev/otog-doc/main/Problem/Subtask.md)
-
-### This user guide is available only in Thai language.
+<h1> -------------------------------------------> กดด้านขวา </h1>
