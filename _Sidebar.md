@@ -1,6 +1,6 @@
 # สารบัญ
 
-- [🏠 หน้าหลัก](https://github.com/phakphum-dev/otog-doc/wiki/One-Tambon-One-Grader)
+- [🏠 หน้าหลัก](https://github.com/phakphum-dev/otog-doc/wiki)
 
 ## โจทย์ขั้นปกติ
 
