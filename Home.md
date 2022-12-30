@@ -5,5 +5,3 @@
 <p align="center">
   คู่มือการใช้ OTOG สำหรับ ADMIN<br><i>OTOG User Guide for ADMIN</i>
 </p>
-
-<p font-size="100%"> -------------------------------------------> กดด้านขวา </p>
