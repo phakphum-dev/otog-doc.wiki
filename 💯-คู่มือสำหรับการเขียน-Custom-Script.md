@@ -11,9 +11,9 @@
 
 ในปัจจุบัน `Custom Script` จะมี 3 ลักษณะ ดังนี้
 
-- [check.cpp](/customScript/📃%20check.cpp.md) เป็น script cpp สำหรับโจทย์เก่า สามารถตรวจได้แค่ผ่านหรือไม่ผ่าน
-- [interactive_script.py](/customScript/🐍%20interactive_script.py.md) เป็น script python สำหรับโจทย์ใหม่ สามารถตรวจได้แค่ผ่านหรือไม่ผ่าน
-- [partial.cpp](/customScript/📃%20partial.cpp.md) เป็น script cpp สำหรับโจทย์ใหม่ สามารถตรวจได้ทั้งผ่าน ไม่ผ่าน และผ่านบางส่วนที่สามารถกำหนดคะแนนได้
+- [check.cpp](https://github.com/phakphum-dev/otog-doc/wiki/%F0%9F%93%83-check.cpp) เป็น script cpp สำหรับโจทย์เก่า สามารถตรวจได้แค่ผ่านหรือไม่ผ่าน
+- [interactive_script.py](https://github.com/phakphum-dev/otog-doc/wiki/%F0%9F%90%8D-interactive_script.py) เป็น script python สำหรับโจทย์ใหม่ สามารถตรวจได้แค่ผ่านหรือไม่ผ่าน
+- [partial.cpp](https://github.com/phakphum-dev/otog-doc/wiki/%F0%9F%93%83-partial.cpp) เป็น script cpp สำหรับโจทย์ใหม่ สามารถตรวจได้ทั้งผ่าน ไม่ผ่าน และผ่านบางส่วนที่สามารถกำหนดคะแนนได้
 
 
 ## ⚠ ข้อควรระวัง
